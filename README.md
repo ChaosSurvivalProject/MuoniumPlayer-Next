@@ -109,3 +109,18 @@ Fabric 模块默认不纳入 `./gradlew build`——Loom 需下载 Minecraft 客
 [QQ 音乐](docs/qq-music.md) · [安全](docs/security.md) · [发布](docs/release.md) · [测试报告](docs/test-report.md) ·
 [真机测试](docs/real-device-testing.md) ·
 [实施计划](docs/implementation-plan.md) · [风险清单](docs/risk-register.md) · [环境报告](docs/environment-report.md)
+
+---
+
+## 🌌 星穹旅驿全家桶 / Chaos Survival Project
+
+> 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 出品。探索我们的全部开源项目：
+
+- 🌐 **官方网站**：https://chaossurvivalproject.github.io/
+- ⭐ **GitHub 组织 / 源码与反馈**：https://github.com/ChaosSurvivalProject
+- 📦 **Modrinth 下载（24 项目）**：https://modrinth.com/organization/chaossurvivalproject
+- 📖 **MC百科词条**：https://www.mcmod.cn/
+
+遇到问题或有功能建议？请到本仓库的 [Issues](https://github.com/ChaosSurvivalProject/MuoniumPlayer-Next/issues) 反馈 —— 星穹旅驿团队倾力维护。
+
+*星穹旅驿出品 · 开源免费 · 欢迎 Star ⭐*
